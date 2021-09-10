@@ -1,2 +1,2 @@
-*[[ArcGIS]]
-  *[[ABC]]
+* [[ArcGIS]]
+  * [[ABC]]
