@@ -20,6 +20,7 @@
 ### 可視化
 * [[estout/esttabの際にlocal statsが表示されない]]
 * [[複数のグラフを一つのグラフにくっつけるときにlegendを一つにする(grc1leg)]]
+* [[グラフを別ウインドウで表示させない(set graph off, graph + nodraw)]]
 ### 分析  
 * [[変数や文字列の組でループを回す(local)]]
 * [[local変数の共通部分を抜き出す]]
