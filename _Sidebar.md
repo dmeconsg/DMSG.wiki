@@ -6,6 +6,7 @@
 * [[重複する観測値を残す(duplicates keep)]]
 * [[egen sum()とgen sum()]]
 * [[上から次のobservationが出てくるまで同じ値または文字列を入力する(fill fown)]]
+* [[複数のグラフを一つのグラフにくっつけるときにlegendを一つにする(grc1leg)]]
 * [[local変数から特定の変数を落とす]]
 * [[データセット結合：あなたが探しているのは「merge m:m」？それとも「joinby」？]]
 * [[列の順番を変える (order, move)]]
