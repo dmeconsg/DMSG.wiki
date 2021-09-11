@@ -2,10 +2,9 @@
 We provide explanations of useful codes in Japanese for data cleaning, analysis, visualization like memorandum. Our software focuses on STATA, R, Python, ArcGIS.  
   
 ## Stata
-<details><summary>　Stata　</summary><div>
+<details><summary>　記事一覧　</summary><div>
 
-<details><summary> データクリーニング </summary><div>
-
+### データクリーニング 
 * [[複数の変数をまとめて指定する]]
 * [[collapseしても変数の名前をキープする]]
 * [[変数名を取得する (ds)]]
@@ -21,8 +20,6 @@ We provide explanations of useful codes in Japanese for data cleaning, analysis,
 * [[文字列の空白を削除する(subinstr)]]
 * [[全ての変数名をlocalとして指定する(unab)]]
 * [[特定の文字列が含まれているかを識別する(ustrpos)]]
-</div></details>
-
 ### 可視化
 * [[estout/esttabの際にlocal statsが表示されない]]
 * [[複数のグラフを一つのグラフにくっつけるときにlegendを一つにする(grc1leg)]]
@@ -32,4 +29,7 @@ We provide explanations of useful codes in Japanese for data cleaning, analysis,
 </div></details>
 
 ## ArcGIS
+<details><summary>　記事一覧　</summary><div>
+
 * [[ABC]]
+</div></details>
