@@ -1,9 +1,11 @@
 日本語で経済学分析に有用なコードの備忘録を作成しています。  
 We provide explanations of useful codes in Japanese for data cleaning, analysis, visualization like memorandum. Our software focuses on STATA, R, Python, ArcGIS.  
   
-##　<details><summary>　Stata　</summary><div>
+## Stata
+<details><summary>　Stata　</summary><div>
 
-### データクリーニング
+<details><summary> データクリーニング </summary><div>
+
 * [[複数の変数をまとめて指定する]]
 * [[collapseしても変数の名前をキープする]]
 * [[変数名を取得する (ds)]]
@@ -19,6 +21,8 @@ We provide explanations of useful codes in Japanese for data cleaning, analysis,
 * [[文字列の空白を削除する(subinstr)]]
 * [[全ての変数名をlocalとして指定する(unab)]]
 * [[特定の文字列が含まれているかを識別する(ustrpos)]]
+</div></details>
+
 ### 可視化
 * [[estout/esttabの際にlocal statsが表示されない]]
 * [[複数のグラフを一つのグラフにくっつけるときにlegendを一つにする(grc1leg)]]
