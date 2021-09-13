@@ -39,9 +39,9 @@ We provide explanations of useful codes in Japanese for data cleaning, analysis,
 * [[ABC]]
 </div></details>
 
-## 分野別論文まとめ
+## 分野別論文レビュー
 <details><summary>　記事一覧　</summary><div>
 
-* [[技術導入論文レビュー]]
+* [[Technology Adoption]]
 
 </div></details>
