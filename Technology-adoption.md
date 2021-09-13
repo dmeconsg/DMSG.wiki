@@ -4,12 +4,12 @@
 1. 新品種の導入  
 期待収益を増やす新品種の採用率が低い原因には、情報アクセスの不十分さ、種子の供給の不十分さ(店までの道路が整備されていない等のインフラの問題含む)、流動性制約、品質の不均一性などが考えられる  
 評価軸として収量以外にも、保存のしやすさ、加工のしやすさ、味なども重要である  
-2. 無機肥料の利用
+2. 無機肥料の利用  
 利用が少ない背景は流動性制約、肥料へのアクセス(取引費用と輸送費用の高さ)、ダウンサイドリスク、収量の増分が小さいことなどがわかっている  
-3. Integrated farm management system
+3. Integrated farm management system  
 Integrated soil fertility managementが生産量を増やす、初期投資が大きいため現在の資源が豊富な農家ほど導入しやすい  
 Improved rice cultivation practices: 低地稲作の収量増加のためには土壌・水管理が重要  
-4. Social learning / farmer-to-farmer extension
+4. Social learning / farmer-to-farmer extension  
 農家は自分で試すだけでなく仲間の観察や知識の共有でbeliefを更新することができる(social learning). 特に、農家間で条件や技術レベルにheterogeneityがない時に有効  
 Social learningは、単純な隣人より、親族や自主的に結成されたグループの方がより効果的である可能性が高い  
 情報ネットワークの中心にいる人や革新的・リーダー的な人を起点に情報を広めた方が早く伝播する一方で、heterogeneityがある場合は平均的な人を起点にした方が効果的な場合もある、「自分よりちょっと優れている人」に学びたいというパターンもある  
@@ -21,16 +21,16 @@ Social learningは、単純な隣人より、親族や自主的に結成され�
 技術要素のうち、自分が重要だと思っていない要素に関しての注意が弱い  
 本当は重要な要素についての情報を与えることで、生産性が向上する(例)Hanna et al. (2014)海苔養殖でpod sizeの重要性を伝えると生産性向上  
 ※Heterogeneity→人によって重要な要素が異なる可能性  
-2.	Present bias
+2.	Present bias  
 Present-biasによって最適なリターンを得るための意思決定ができない(Duflo et al.(2011)など)  
 学習が先延ばしにされることもある→この場合学習コストを下げると効果的  
-3.	Behavioral learning
+3.	Behavioral learning  
 情報を交換することへの障壁：(教える側)妬みや競争心、altruismの低さ、自分の教えたことのせいで他の人に悪い結果があると困る (学ぶ側)能力の低さを見せたくない  
 情報を解釈することへの障壁：教えてくれる人が間違っている可能性への想像の欠如、少数のサンプル(近しい人、最近の結果)からしか情報を得られないサンプリングバイアス、うまくいったことは強調されるが失敗はあまり広まらないという不均衡の可能性もある  
 
 ### Foster, A. D., & Rosenzweig, M. R. (2010). Microeconomics of technology adoption. Annu. Rev. Econ., 2(1), 395-424.
-1. Input and Return
-2. Learning
+1. Input and Return  
+2. Learning  
 Learningの結果技術の採用が増えることもあれば減ることもある→証拠を捉えるのが難しい  
 ベイズ更新でモデルを記述することができる  
 測定誤差があるので、他の人の結果をみてlearningしようとすると情報量が少ない  
