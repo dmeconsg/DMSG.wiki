@@ -42,4 +42,6 @@ We provide explanations of useful codes in Japanese for data cleaning, analysis,
 ## 分野別論文まとめ
 <details><summary>　記事一覧　</summary><div>
 
+* [[技術導入論文レビュー]]
+
 </div></details>
