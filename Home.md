@@ -42,6 +42,6 @@ We provide explanations of useful codes in Japanese for data cleaning, analysis,
 ## 分野別論文レビュー
 <details><summary>　記事一覧　</summary><div>
 
-* [[Technology Adoption]]
+* [[Technology adoption]]
 
 </div></details>
