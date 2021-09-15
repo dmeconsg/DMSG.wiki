@@ -37,6 +37,7 @@ We provide explanations of useful codes in Japanese for data cleaning, analysis,
 <details><summary>　記事一覧　</summary><div>
 
 * [[ABC]]
+* [[今日の学]]
 </div></details>
 
 ## 分野別論文レビュー
