@@ -1,4 +1,4 @@
-　回帰分析などの結果をきれいに出力するコマンドである`esttab`であるが、表の下のほうに固定効果(FE)の有無や説明変数の有無など複数の情報を入れようとすると、うまく表示されないエラーがあった(他の人はうまくいっているようなので理由不明)。`esttab` や`estadd`の使い方は多くの方が書いていますが、特に`estadd`に関しては、以下の[リンク](https://dariotoman.com/teaching/eco403/using_esttab:embed:cite)がわかりやすかったです  
+　回帰分析などの結果をきれいに出力するコマンドである`esttab`であるが、表の下のほうに固定効果(FE)の有無や説明変数の有無など複数の情報を入れようとすると、うまく表示されないエラーがあった(他の人はうまくいっているようなので理由不明)。`esttab` や`estadd`の使い方は多くの方が書いていますが、特に`estadd`に関しては、こちらの[リンク](https://dariotoman.com/teaching/eco403/using_esttab:embed:cite)がわかりやすかったです  
 
 ```
 local controls x1 x2 x3
