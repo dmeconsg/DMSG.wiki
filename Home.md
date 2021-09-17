@@ -12,10 +12,10 @@ DMSGの知見共有ライブラリ
 
 </div></details>  
 <details><summary>　Agriculture　</summary><div>
-
+* [[Liu, E. M. (2013). Time to change what to sow: Risk preferences and technology adoption decisions of cotton farmers in China.]]
 </div></details>  
 <details><summary>　Behavior　</summary><div>
-
+* [[Liu, E. M. (2013). Time to change what to sow: Risk preferences and technology adoption decisions of cotton farmers in China.]]
 </div></details>  
 <details><summary>　Conflict　</summary><div>
 
