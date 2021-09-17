@@ -11,46 +11,60 @@ DMSGの知見共有ライブラリ
 <details><summary>　Econometric Method　</summary><div>
 
 </div></details>  
-<details><summary>　Agriculture　</summary><div>
+<details><summary>　Agriculture　</summary><div>  
+
 * [[Liu, E. M. (2013). Time to change what to sow: Risk preferences and technology adoption decisions of cotton farmers in China.]]
 </div></details>  
-<details><summary>　Behavior　</summary><div>
+<details><summary>　Behavior　</summary><div>  
+
 * [[Liu, E. M. (2013). Time to change what to sow: Risk preferences and technology adoption decisions of cotton farmers in China.]]
 </div></details>  
 <details><summary>　Conflict　</summary><div>
 
+
 </div></details>  
 <details><summary>　Education　</summary><div>
+
 
 </div></details>  
 <details><summary>　Environment　</summary><div>
 
+
 </div></details>  
 <details><summary>　Gender　</summary><div>
+
 
 </div></details>  
 <details><summary>　Health　</summary><div>
 
+
 </div></details>  
 <details><summary>　History　</summary><div>
+
 
 </div></details>  
 <details><summary>　Industrial Organization　</summary><div>
 
+
 </div></details>  
 <details><summary>　Infrastructure　</summary><div>
+
 
 </div></details>  
 <details><summary>　Labour　</summary><div>
 
+
 </div></details>  
 <details><summary>　Resource　</summary><div>
+
 
 </div></details>  
 <details><summary>　Political Economics　</summary><div>
 
+
 </div></details>  
 <details><summary>　Urban　</summary><div>
+
 
 </div></details>  
 
