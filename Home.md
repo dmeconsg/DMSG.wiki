@@ -1,7 +1,62 @@
-日本語で経済学分析に有用なコードの備忘録を作成しています。  
-We provide explanations of useful codes in Japanese for data cleaning, analysis, visualization like memorandum. Our software focuses on STATA, R, Python, ArcGIS.  
+DMSGの知見共有ライブラリ
+
+## 分野別論文レビュー
+### 含める内容  
+* Research Question (What and Why)  
+* Data  
+* Empirical Strategy  
+* Result  
+* Implication, Discussion  
+### ジャンル(適宜追加)
+<details><summary>　Econometric Method　</summary><div>
+
+</div></details>  
+<details><summary>　Agriculture　</summary><div>
+
+</div></details>  
+<details><summary>　Behavior　</summary><div>
+
+</div></details>  
+<details><summary>　Conflict　</summary><div>
+
+</div></details>  
+<details><summary>　Education　</summary><div>
+
+</div></details>  
+<details><summary>　Environment　</summary><div>
+
+</div></details>  
+<details><summary>　Gender　</summary><div>
+
+</div></details>  
+<details><summary>　Health　</summary><div>
+
+</div></details>  
+<details><summary>　History　</summary><div>
+
+</div></details>  
+<details><summary>　Industrial Organization　</summary><div>
+
+</div></details>  
+<details><summary>　Infrastructure　</summary><div>
+
+</div></details>  
+<details><summary>　Labour　</summary><div>
+
+</div></details>  
+<details><summary>　Resource　</summary><div>
+
+</div></details>  
+<details><summary>　Political Economics　</summary><div>
+
+</div></details>  
+<details><summary>　Urban　</summary><div>
+
+</div></details>  
+
+
   
-## Stata
+## Stataコード(ブログの移植)
 <details><summary>　記事一覧　</summary><div>
 
 ### データクリーニング
@@ -31,18 +86,4 @@ We provide explanations of useful codes in Japanese for data cleaning, analysis,
 * [[バランステーブルを作る(iebaltab)]]
 * [[変数や文字列の組でループを回す(local)]]
 * [[local変数の共通部分を抜き出す]]
-</div></details>
-
-## ArcGIS
-<details><summary>　記事一覧　</summary><div>
-
-* [[ABC]]
-* [[今日の学]]
-</div></details>
-
-## 分野別論文レビュー
-<details><summary>　記事一覧　</summary><div>
-
-* [[Technology adoption]]
-
 </div></details>
